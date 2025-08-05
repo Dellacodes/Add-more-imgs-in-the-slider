@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>About</title>
+    <style>
+        /* 🌑 Global Styles */
+body {
+  background-color: #121212;
+  color: #E0E0E0;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+    background-color: #1A1A1A;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+  font-size: 50px;
+}
+/* 🧢 Header Styling */
+header {
+  background-color: #1A1A1A;
+  padding: 30px 0;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+header h1 {
+  color: #FFFFFF;
+  font-size: 36px;
+  text-shadow: 2px 2px #000;
+}
+
+/* 🧭 Navigation Bar */
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: #181818;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+nav a {
+  color: #E0E0E0;
+  text-decoration: none;
+  margin: 0 20px;
+  padding: 8px 16px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #333;
+  color: #1E90FF;
+}
+
+/* 📜 Main Content */
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #1A1A1A;
+  border: 1px solid #333;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+main p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* 👣 Footer (optional) */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+/* Section Dividers */
+.about-content section {
+  border-bottom: 1px solid #333;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}
+
+/* Animated Headings */
+.about-content h1 {
+  position: relative;
+  animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Soft Glowing Marked Text */
+.about-content mark {
+  background-color: transparent;
+  color: #9B59B6;
+  text-shadow: 0 0 6px #9B59B6;
+  font-weight: bold;
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0% { text-shadow: 0 0 6px #9B59B6; }
+  50% { text-shadow: 0 0 12px #C084FC; }
+  100% { text-shadow: 0 0 6px #9B59B6; }
+}
+
+/* Subtle Paragraph Fade-In */
+.about-content p {
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 🧱 Fancy Section Blocks */
+.about-content section {
+  background: linear-gradient(to right, #1A1A1A, #2C2C2C);
+  border: 1px solid #444;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+  padding: 30px;
+  margin-bottom: 50px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+}
+
+/* 🔁 Hover Animation */
+.about-content section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.6);
+}
+
+/* ✨ Decorative Header Line */
+.about-content section::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 20px;
+  width: 40px;
+  height: 4px;
+  background-color: #9B59B6;
+  border-radius: 2px;
+}
+
+/* 🎯 Section Titles */
+.about-content h1 {
+  font-size: 30px;
+  background: linear-gradient(to right, #E0E0E0, #FFFFFF);
+-webkit-background-clip: text;
+background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+}
+
+/* 📘 First-line emphasis */
+.about-content p::first-line {
+  font-weight: bold;
+}
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>About Us</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="location.html">Location</a>
+    </nav>
+    <main>
+        <main class="about-content">
+            <section>
+                <h1>Crafting Quality Paper Solutions</h1>
+                <p>Inside Kenya’s Leading Envelope Manufacturer</p>
+                <p>In the heart of Kenya’s vibrant industrial sector, Coders Envelopes Ltd. is setting new standards in the
+                    production of high-quality envelopes for businesses and consumers alike. Founded in 2010 and headquartered
+                    in Nairobi, the company has grown steadily to become one of the country’s foremost producers of paper
+                    envelope solutions.</p>
+            </section>
+        
+            <section>
+                <h1>A Tradition of Excellence and Innovation</h1>
+                <p>Coders began as a small family-owned workshop specializing in hand-assembled envelopes. Today, it boasts a
+                    modern facility equipped with advanced envelope-making machines capable of producing thousands of units
+                    daily. The company’s commitment to innovation is evident in its investment in automated cutting, folding,
+                    and gluing technologies that improve precision and efficiency.</p>
+            </section>
+        
+            <section>
+                <h1>Product Range and Customization</h1>
+                <p>Serving various sectors including finance, education, and logistics, Coders offers a diverse range of
+                    envelopes—from standard business sizes and padded mailers to eco-friendly options made with recycled
+                    materials. Their custom printing services allow clients to add logos, branding, and postage marks, making
+                    each envelope a personalized communication tool.</p>
+            </section>
+        
+            <section>
+                <h1>Sustainability at the Core</h1>
+                <p>With rising environmental awareness, Coders Envelopes Ltd. has embraced sustainability by sourcing
+                    FSC-certified paper and employing waste reduction practices in manufacturing. Their eco-friendly envelopes
+                    have become increasingly popular among Kenyan businesses seeking to reduce their carbon footprint.</p>
+            </section>
+        
+            <section>
+                <h1>Commitment and Market Reach</h1>
+                <p>Coders prides itself on exceptional customer service, delivering orders promptly across Kenya and
+                    neighboring countries. Their reliable supply chain and tailored solutions make them a preferred partner for
+                    corporations and government agencies alike.</p>
+            </section>
+        
+            <section>
+                <h1>Looking Ahead</h1>
+                <p><mark>We have plans to expand production capacity and introduce biodegradable packaging products. Coders
+                        Envelopes Ltd. is well-positioned to meet the growing demand for sustainable and quality paper packaging
+                        in East Africa.</mark></p>
+            </section>
+        </main>
+    </main>
+</body>
+
+</html>

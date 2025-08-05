@@ -14,6 +14,34 @@
 
     }
 
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #181818;
+      padding: 15px 0;
+      display: flex;
+      justify-content: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+      z-index: 1000;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    nav a {
+      color: #E0E0E0;
+      text-decoration: none;
+      margin: 0 20px;
+      padding: 8px 16px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #333;
+      color: #1E90FF;
+    }
+
     .slider {
       max-width: 800px;
       margin: 50px auto;
@@ -90,9 +118,16 @@
   </style>
 </head>
 <body>
-    <header style="background: #d6c3a3; color: #3e2c13; text-align: center; padding: 20px 0; font-family: 'Roboto', sans-serif;">
+    <header style="background: #d6c3a3; color: #3e2c13; text-align: center; padding: 20px 0; font-family: 'Roboto', sans-serif; margin-top: 25px;">
         <h1>Envelope History Carousel</h1>
         <p style="font-size: 18px;">Explore the evolution of envelopes through time.</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="location.html">Location</a>
+        </nav>
 
   <div class="slider">
     <input type="radio" name="slide" id="s1" checked>
