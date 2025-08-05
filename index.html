@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Envelope History Carousel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-image: url("jj.jpeg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      font-family: 'Georgia', serif;
+      margin: 0;
+
+    }
+
+    .slider {
+      max-width: 800px;
+      margin: 50px auto;
+      position: relative;
+      overflow: hidden;
+      border: 2px solid #d6c3a3;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      background: #fff;
+    }
+
+    input[type="radio"] {
+      display: none;
+    }
+
+    .slides {
+      display: flex;
+      width: 2400px;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .slide {
+      width: 800px;
+      flex-shrink: 0;
+      text-align: center;
+    }
+
+    .slide img {
+      width: 100%;
+      filter: sepia(20%);
+      display: block;
+    }
+
+    .caption {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      background-color: rgba(245, 235, 220, 0.8);
+      margin: 10px auto;
+      padding: 15px;
+      max-width: 90%;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+    }
+
+    #s1:checked ~ .slides { transform: translateX(0); }
+    #s2:checked ~ .slides { transform: translateX(-800px); }
+    #s3:checked ~ .slides { transform: translateX(-1600px); }
+
+    .nav {
+      position: absolute;
+      top: 50%;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      transform: translateY(-50%);
+      z-index: 2;
+    }
+
+    .nav label {
+      background: rgba(255,255,255,0.8);
+      font-size: 30px;
+      padding: 10px;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+      user-select: none;
+    }
+
+    .nav label { display: none; }
+
+    #s1:checked ~ .nav .next-s2,
+    #s2:checked ~ .nav .prev-s1,
+    #s2:checked ~ .nav .next-s3,
+    #s3:checked ~ .nav .prev-s2,
+    #s3:checked ~ .nav .next-s1 { display: inline-block; }
+  </style>
+</head>
+<body>
+    <header style="background: #d6c3a3; color: #3e2c13; text-align: center; padding: 20px 0; font-family: 'Roboto', sans-serif;">
+        <h1>Envelope History Carousel</h1>
+        <p style="font-size: 18px;">Explore the evolution of envelopes through time.</p>
+
+  <div class="slider">
+    <input type="radio" name="slide" id="s1" checked>
+    <input type="radio" name="slide" id="s2">
+    <input type="radio" name="slide" id="s3">
+
+    <div class="nav">
+      <label for="s1" class="next-s1">→</label>
+      <label for="s2" class="next-s2">→</label>
+      <label for="s3" class="next-s3">→</label>
+
+      <label for="s1" class="prev-s1">←</label>
+      <label for="s2" class="prev-s2">←</label>
+      <label for="s3" class="prev-s3">←</label>
+    </div>
+
+    <div class="slides">
+      <div class="slide">
+        <img src="download (1).jpeg" alt="Penny Black Envelope">
+        <div class="caption">1840 – The Penny Black era introduced postal envelopes in Britain.</div>
+      </div>
+      <div class="slide">
+        <img src="download 56576757.jpeg" alt="Vintage Air Mail Envelope">
+        <div class="caption">1920s – Airmail envelopes became popular, often with patriotic borders.</div>
+      </div>
+      <div class="slide">
+        <img src="images 3333344444.jpeg" alt="Handmade Envelope">
+        <div class="caption">Modern artisanal envelopes bring charm and character to handwritten letters.</div>
+      </div>
+    </div>
+  </div>
+
+<article
+    style="font-family: 'Playfair Display', serif; background-color: #fef6e4; padding: 40px; max-width: 800px; margin: auto;">
+    <h1 style="text-align: center;">The History of Envelopes</h1>
+
+    <p>Long before the modern envelope slipped silently into mailboxes across the world, messages were carried in
+        ingenious forms. The origins of envelope-like wrappings trace back to ancient Mesopotamia, where clay tablets
+        inscribed with cuneiform were enclosed in baked clay cases for secure delivery—arguably the first “envelope” in
+        recorded history.</p>
+
+    <p>Paper envelopes emerged in China, likely around the Tang dynasty (circa 618–907 AD), where monetary gifts were
+        wrapped in folded paper for ceremonial offerings. Later, in 17th century Europe, letters were folded and sealed
+        with wax—security was in the seal, not in an outer cover.</p>
+
+    <p>The true breakthrough came in 1840 with the introduction of the Penny Post in Britain. That same year saw the
+        arrival of the <strong>Penny Black</strong>, the world's first postage stamp, and the use of pre-folded postal
+        stationery with adhesive flaps, kicking off the age of commercial envelopes.</p>
+
+    <p>By the 1850s, envelope-making machines were revolutionizing production, enabling shapes like the diamond and
+        oblong flap to be mass-produced. In the 1920s, <em>airmail envelopes</em> with decorative red-and-blue borders
+        became iconic symbols of international communication.</p>
+
+    <p>Today, envelopes range from functional to ornamental. From the padded protective layers for delicate deliveries
+        to artisan-crafted wedding envelopes embossed in gold foil, their design still reflects the intimacy, purpose,
+        and story of what they carry inside.</p>
+
+    <p style="text-align: center; font-style: italic;">In every envelope, a message unfolds—not just in words, but in
+        form and intention.</p>
+</article>
+
+    <footer style="background: #d6c3a3; color: #3e2c13; text-align: center; padding: 20px 0; font-family: 'Roboto', sans-serif; margin-top: 40px;">
+        &copy; 2024 Envelope History Carousel &mdash; Crafted for learning and inspiration.
+    </footer>
+</body>
+</html>
